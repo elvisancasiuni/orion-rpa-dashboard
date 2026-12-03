@@ -7730,6 +7730,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S413993 - MASS_CARRION_12",
       "detalle": "Correo enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-03T16:27:29-05:00-correo_individual-MINISTERIO DEL AMBIENTE",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-03T16:27:29-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DEL AMBIENTE"
     }
   ]
 }
