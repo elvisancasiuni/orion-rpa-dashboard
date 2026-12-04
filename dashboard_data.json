@@ -8198,6 +8198,15 @@
       "asunto": "S486949 - DBA - CONECTAMEF_CAJAMARCA_RESPALDO\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - 412081 DBA - AVENIDA CIRCUNVALACION NRO. S/N (ABANCAY - ABANCAY - APURIMAC)\nS486949 - DBA - CONECTAMEF_CAJAMARCA_RESPALDO\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - 412081 DBA - AVENIDA CIRCUNVALACION NRO. S/N (ABANCAY - ABANCAY - APURIMAC)\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-04T15:31:33-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-04T15:31:33-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
