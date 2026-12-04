@@ -8450,6 +8450,15 @@
       "asunto": "+51 989 854 373",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-04T16:36:32-05:00-correo_individual-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T16:36:32-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DE ECONOMIA Y FINANZAS - DBA - S486971 - CONECTAMEF_HUACHO_RESPALDO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
