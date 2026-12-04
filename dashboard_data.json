@@ -7739,6 +7739,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)",
       "detalle": "Correo enviado",
       "referencia": "MINISTERIO DEL AMBIENTE"
+    },
+    {
+      "id": "2026-12-04T12:09:07-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T12:09:07-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S475422",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
