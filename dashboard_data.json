@@ -8189,6 +8189,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486949 - DBA - CONECTAMEF_CAJAMARCA_RESPALDO",
       "detalle": "Correo enviado",
       "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-04T15:31:01-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-04T15:31:01-05:00",
+      "cantidad": 1,
+      "asunto": "S486949 - DBA - CONECTAMEF_CAJAMARCA_RESPALDO\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - 412081 DBA - AVENIDA CIRCUNVALACION NRO. S/N (ABANCAY - ABANCAY - APURIMAC)\nS486949 - DBA - CONECTAMEF_CAJAMARCA_RESPALDO\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - 412081 DBA - AVENIDA CIRCUNVALACION NRO. S/N (ABANCAY - ABANCAY - APURIMAC)\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
