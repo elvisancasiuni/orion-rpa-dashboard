@@ -7973,6 +7973,15 @@
       "asunto": "S486923 - DBA - CONECTAMEF_HUARAZ_RESPALDO\nS486922 - DBA - CONECTAMEF_HUARAZ_PRINCIPAL\nGTD PERÚ S.A - DBA - S457512-S457513\nS486923 - DBA - CONECTAMEF_HUARAZ_RESPALDO\nS486922 - DBA - CONECTAMEF_HUARAZ_PRINCIPAL\nGTD PERÚ S.A - DBA - S457512-S457513\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-04T14:45:42-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-04T14:45:42-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
