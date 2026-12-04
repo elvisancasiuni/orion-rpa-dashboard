@@ -8378,6 +8378,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-04T16:26:59-05:00-correo_individual-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T16:26:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486963 - DBA - CONECTAMEF_LAMBAYEQUE_RESPALDO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
