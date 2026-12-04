@@ -7955,6 +7955,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486922 - DBA - CONECTAMEF_HUARAZ_PRINCIPAL",
       "detalle": "Correo enviado",
       "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-04T14:44:28-05:00-correo_masiva-GTD PERÚ S.A",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-04T14:44:28-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERÚ S.A - DBA - S457512-S457513",
+      "detalle": "Correo enviado",
+      "referencia": "GTD PERÚ S.A"
     }
   ]
 }
