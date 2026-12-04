@@ -7883,6 +7883,15 @@
       "asunto": "S486943 - DBA - CONECTAMEF_UCAYALI_RESPALDO\nS486942 - DBA - CONECTAMEF_UCAYALI_PRINCIPAL\nS486943 - DBA - CONECTAMEF_UCAYALI_RESPALDO\nS486942 - DBA - CONECTAMEF_UCAYALI_PRINCIPAL\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-04T14:12:15-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-04T14:12:15-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
