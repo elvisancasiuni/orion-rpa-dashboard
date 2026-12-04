@@ -7964,6 +7964,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERÚ S.A - DBA - S457512-S457513",
       "detalle": "Correo enviado",
       "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-04T14:44:55-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-04T14:44:55-05:00",
+      "cantidad": 1,
+      "asunto": "S486923 - DBA - CONECTAMEF_HUARAZ_RESPALDO\nS486922 - DBA - CONECTAMEF_HUARAZ_PRINCIPAL\nGTD PERÚ S.A - DBA - S457512-S457513\nS486923 - DBA - CONECTAMEF_HUARAZ_RESPALDO\nS486922 - DBA - CONECTAMEF_HUARAZ_PRINCIPAL\nGTD PERÚ S.A - DBA - S457512-S457513\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
