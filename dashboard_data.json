@@ -8297,6 +8297,15 @@
       "asunto": "+51 943 892 796",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "GTD PERU S.A"
+    },
+    {
+      "id": "2026-12-04T15:42:05-05:00-whatsapp-SYMPLE NET",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-04T15:42:05-05:00",
+      "cantidad": 1,
+      "asunto": "+51 975 129 091",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SYMPLE NET"
     }
   ]
 }
