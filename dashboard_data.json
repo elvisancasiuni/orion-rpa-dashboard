@@ -8036,6 +8036,15 @@
       "asunto": "+51 943 892 796",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "GTD PERÚ S.A"
+    },
+    {
+      "id": "2026-12-04T14:48:20-05:00-whatsapp-GTD PERÚ S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-04T14:48:20-05:00",
+      "cantidad": 1,
+      "asunto": "+51 972 030 724",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERÚ S.A"
     }
   ]
 }
