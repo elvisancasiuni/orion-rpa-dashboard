@@ -8720,6 +8720,15 @@
       "asunto": "+51 943 892 796",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "GTD PERU S.A"
+    },
+    {
+      "id": "2026-12-04T20:28:14-05:00-correo_individual-COMPARTAMOS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T20:28:14-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S368794 - 37_Callao",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
