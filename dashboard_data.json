@@ -8657,6 +8657,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-04T19:31:15-05:00-correo_individual-COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T19:31:15-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES - DBI 406714 - CALLE E. PALACIOS NRO. 170 URB. LAS MERCEDES (PIURA - PIURA - PIURA)",
+      "detalle": "Correo enviado",
+      "referencia": "COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES"
     }
   ]
 }
