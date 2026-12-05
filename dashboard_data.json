@@ -8666,6 +8666,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES - DBI 406714 - CALLE E. PALACIOS NRO. 170 URB. LAS MERCEDES (PIURA - PIURA - PIURA)",
       "detalle": "Correo enviado",
       "referencia": "COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES"
+    },
+    {
+      "id": "2026-12-04T19:39:09-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-04T19:39:09-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414026 - MASS_CHAVIN_3_SA",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
