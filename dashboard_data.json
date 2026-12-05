@@ -8936,6 +8936,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S368912 - 99_Villa Maria del Triunfo 01",
       "detalle": "Correo enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-05T10:44:19-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-05T10:44:19-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
