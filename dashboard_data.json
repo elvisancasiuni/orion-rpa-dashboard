@@ -9035,6 +9035,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | HERMES TRANSPORTES BLINDADOS SA - DBA - S418531",
       "detalle": "Correo enviado",
       "referencia": "HERMES TRANSPORTES BLINDADOS SA"
+    },
+    {
+      "id": "2026-12-06T03:34:07-05:00-correo_individual-TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-06T03:34:07-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | Chiclayo-Patasca - S423852 - TIENDAS DEL MEJORAMIENTO DEL HOGAR",
+      "detalle": "Correo enviado",
+      "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
     }
   ]
 }
