@@ -9458,6 +9458,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL NETWORKS S.A.C. - DBA - S437592-S437593",
       "detalle": "Correo enviado",
       "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-06T12:54:26-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T12:54:26-05:00",
+      "cantidad": 1,
+      "asunto": "+51 981 116 382",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
     }
   ]
 }
