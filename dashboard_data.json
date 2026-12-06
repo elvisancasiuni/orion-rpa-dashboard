@@ -9647,6 +9647,15 @@
       "asunto": "@marcovelizg",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "MINERA CORONA"
+    },
+    {
+      "id": "2026-12-06T14:12:18-05:00-whatsapp-MINERA CORONA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T14:12:18-05:00",
+      "cantidad": 1,
+      "asunto": "@marcovelizg",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINERA CORONA"
     }
   ]
 }
