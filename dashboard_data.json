@@ -9044,6 +9044,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | Chiclayo-Patasca - S423852 - TIENDAS DEL MEJORAMIENTO DEL HOGAR",
       "detalle": "Correo enviado",
       "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
+    },
+    {
+      "id": "2026-12-06T03:34:47-05:00-whatsapp-TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T03:34:47-05:00",
+      "cantidad": 1,
+      "asunto": "@a.leguia",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
     }
   ]
 }
