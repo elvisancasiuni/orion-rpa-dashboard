@@ -9017,6 +9017,15 @@
       "asunto": "FALABELLA - DBA - S443276 - HT_SF_SAN ISIDRO (347600)\nS486044-UCV-Lima Centro\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-06T01:05:39-05:00-correo_individual-ENTEL CHILE",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-06T01:05:39-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | TUP_E - LIMA - S430623 - 16600028,16600029 on Galería San Miguel",
+      "detalle": "Correo enviado",
+      "referencia": "ENTEL CHILE"
     }
   ]
 }
