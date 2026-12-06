@@ -9656,6 +9656,15 @@
       "asunto": "@marcovelizg",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "MINERA CORONA"
+    },
+    {
+      "id": "2026-12-06T14:44:59-05:00-correo_individual-TRANSPORTADORA DE GAS DEL PERU",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-06T14:44:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | TGP - DBA - S465357 - SCADA PRS2",
+      "detalle": "Correo enviado",
+      "referencia": "TRANSPORTADORA DE GAS DEL PERU"
     }
   ]
 }
