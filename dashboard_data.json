@@ -9071,6 +9071,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL NETWORKS S.A.C. DBA S473198",
       "detalle": "Correo enviado",
       "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-06T04:08:29-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-06T04:08:29-05:00",
+      "cantidad": 1,
+      "asunto": "OPTICAL NETWORKS S.A.C. - DBI - S472130-S472131\nOPTICAL NETWORKS S.A.C. DBA S473198\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
