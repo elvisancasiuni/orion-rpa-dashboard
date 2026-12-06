@@ -8972,6 +8972,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENATI - DBA - S472670 - AVENIDA DIAMANTES NRO. S/N URB. BELLO HORIZONTE INDUSTRIAL (PIURA - PIURA - PIURA)",
       "detalle": "Correo enviado",
       "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-05T22:03:54-05:00-correo_individual-LA TINKA S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-05T22:03:54-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | LA TINKA - DBI - S391728 - SAN JUAN DE LURIGANCHO",
+      "detalle": "Correo enviado",
+      "referencia": "LA TINKA S.A."
     }
   ]
 }
