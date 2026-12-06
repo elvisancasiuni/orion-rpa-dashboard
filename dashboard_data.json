@@ -9701,6 +9701,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414097 - JUSTO_REMINGTON",
       "detalle": "Correo enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-06T15:22:41-05:00-correo_masiva-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-06T15:22:41-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | DBA - S435476 - COMPANIA HARD DISCOUNT S.A.C.",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
