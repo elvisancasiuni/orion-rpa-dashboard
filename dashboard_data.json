@@ -9008,6 +9008,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486044-UCV-Lima Centro",
       "detalle": "Correo enviado",
       "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-05T23:02:44-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-05T23:02:44-05:00",
+      "cantidad": 1,
+      "asunto": "FALABELLA - DBA - S443276 - HT_SF_SAN ISIDRO (347600)\nS486044-UCV-Lima Centro\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
