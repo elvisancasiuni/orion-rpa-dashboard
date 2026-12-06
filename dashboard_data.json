@@ -9080,6 +9080,24 @@
       "asunto": "OPTICAL NETWORKS S.A.C. - DBI - S472130-S472131\nOPTICAL NETWORKS S.A.C. DBA S473198\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-06T04:08:47-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T04:08:47-05:00",
+      "cantidad": 1,
+      "asunto": "+51 981 116 382",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-06T04:08:58-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T04:08:58-05:00",
+      "cantidad": 1,
+      "asunto": "+51 955 479 767",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
     }
   ]
 }
