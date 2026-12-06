@@ -9278,6 +9278,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. S487660 10Mbps",
       "detalle": "Correo enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-06T11:27:39-05:00-correo_masiva-SENATI",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-06T11:27:39-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENATI - DBA - S412098",
+      "detalle": "Correo enviado",
+      "referencia": "SENATI"
     }
   ]
 }
