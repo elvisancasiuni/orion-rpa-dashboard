@@ -9287,6 +9287,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENATI - DBA - S412098",
       "detalle": "Correo enviado",
       "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-06T11:28:24-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-06T11:28:24-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S401293 - MASS_PACHACUE9_VE_MS",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
