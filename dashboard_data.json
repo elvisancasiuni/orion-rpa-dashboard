@@ -9611,6 +9611,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-06T14:09:23-05:00-correo_masiva-MINERA CORONA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-06T14:09:23-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SOC. MINERA CORONA S.A - DBI - S404212 - ALIS - YAUYOS - LIMA",
+      "detalle": "Correo enviado",
+      "referencia": "MINERA CORONA"
     }
   ]
 }
