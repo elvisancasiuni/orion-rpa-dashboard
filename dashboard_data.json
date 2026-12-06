@@ -9773,6 +9773,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-06T15:26:40-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-06T15:26:40-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414107 - MASS_CANTA_31",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
