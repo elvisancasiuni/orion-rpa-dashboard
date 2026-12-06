@@ -9665,6 +9665,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | TGP - DBA - S465357 - SCADA PRS2",
       "detalle": "Correo enviado",
       "referencia": "TRANSPORTADORA DE GAS DEL PERU"
+    },
+    {
+      "id": "2026-12-06T14:45:32-05:00-whatsapp-TRANSPORTADORA DE GAS DEL PERU",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T14:45:32-05:00",
+      "cantidad": 1,
+      "asunto": "+51 997 543 256",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "TRANSPORTADORA DE GAS DEL PERU"
     }
   ]
 }
