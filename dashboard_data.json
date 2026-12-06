@@ -9629,6 +9629,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SOC. MINERA CORONA S.A - DBA - S404211 - ALIS - YAUYOS - LIMA",
       "detalle": "Correo enviado",
       "referencia": "MINERA CORONA"
+    },
+    {
+      "id": "2026-12-06T14:10:39-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-06T14:10:39-05:00",
+      "cantidad": 1,
+      "asunto": "SOC. MINERA CORONA S.A - DBI - S404212 - ALIS - YAUYOS - LIMA\nSOC. MINERA CORONA S.A - DBA - S404211 - ALIS - YAUYOS - LIMA\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
