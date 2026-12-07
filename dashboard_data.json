@@ -9971,6 +9971,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CHICLAYO [RESPALDO] - S411425",
       "detalle": "Correo enviado",
       "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-06T23:16:25-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-06T23:16:25-05:00",
+      "cantidad": 1,
+      "asunto": "SENCICO - CHICLAYO [PRINCIPAL] - S411424\nSENCICO - CHICLAYO [RESPALDO] - S411425\nSW SENCICO - CHICLAYO [PRINCIPAL] - S411424\nSW SENCICO - CHICLAYO [RESPALDO] - S411425\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
