@@ -9989,6 +9989,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL NETWORKS - S434413-S434414 - AVENIDA CIRCUNVALACIÓN NRO. 2886 NODO MS02 (SAN BORJA - LIMA - LIMA)",
       "detalle": "Correo enviado",
       "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-06T23:18:27-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-06T23:18:27-05:00",
+      "cantidad": 1,
+      "asunto": "+51 981 116 382",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
     }
   ]
 }
