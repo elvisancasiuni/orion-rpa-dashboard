@@ -10034,6 +10034,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | THERANET EIRL - DBI - S420868",
       "detalle": "Correo enviado",
       "referencia": "THERANET EIRL"
+    },
+    {
+      "id": "2026-12-07T00:50:15-05:00-whatsapp-THERANET EIRL",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T00:50:15-05:00",
+      "cantidad": 1,
+      "asunto": "@Anakincez",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "THERANET EIRL"
     }
   ]
 }
