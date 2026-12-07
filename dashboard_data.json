@@ -10250,6 +10250,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | HIPERMERCADOS TOTTUS - DBA -S430561",
       "detalle": "Correo enviado",
       "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-07T16:28:21-05:00-whatsapp-HIPERMERCADOS TOTTUS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T16:28:21-05:00",
+      "cantidad": 1,
+      "asunto": "+51 980 481 954",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
     }
   ]
 }
