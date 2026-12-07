@@ -10043,6 +10043,15 @@
       "asunto": "@Anakincez",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "THERANET EIRL"
+    },
+    {
+      "id": "2026-12-07T01:44:21-05:00-correo_individual-SENATI",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-07T01:44:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENATI - DBA - S414569",
+      "detalle": "Correo enviado",
+      "referencia": "SENATI"
     }
   ]
 }
