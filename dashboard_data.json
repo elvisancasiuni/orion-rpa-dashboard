@@ -10178,6 +10178,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERU S.A - DBA - S451059-S451060",
       "detalle": "Correo enviado",
       "referencia": "GTD PERU S.A"
+    },
+    {
+      "id": "2026-12-07T14:13:06-05:00-whatsapp-GTD PERU S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T14:13:06-05:00",
+      "cantidad": 1,
+      "asunto": "+51 943 892 796",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERU S.A"
     }
   ]
 }
