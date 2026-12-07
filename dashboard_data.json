@@ -10169,6 +10169,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | PRISONTEC S.A.C. - S383861 - CALLE LAS CORVINAS (CHANCHAMAYO - CHANCHAMAYO - JUNíN)",
       "detalle": "Correo enviado",
       "referencia": "PRISONTEC"
+    },
+    {
+      "id": "2026-12-07T13:00:55-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-07T13:00:55-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S413993 - MASS_CARRION_12",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
