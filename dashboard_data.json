@@ -9962,6 +9962,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CHICLAYO [PRINCIPAL] - S411424",
       "detalle": "Correo enviado",
       "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-06T23:15:58-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-06T23:15:58-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CHICLAYO [RESPALDO] - S411425",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
     }
   ]
 }
