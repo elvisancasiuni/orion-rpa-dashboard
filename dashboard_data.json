@@ -10196,6 +10196,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERU - S414926 - S414927",
       "detalle": "Correo enviado",
       "referencia": "GTD PERU S.A"
+    },
+    {
+      "id": "2026-12-07T15:55:42-05:00-whatsapp-GTD PERU S.A",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-07T15:55:42-05:00",
+      "cantidad": 1,
+      "asunto": "+51 943 892 796",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "GTD PERU S.A"
     }
   ]
 }
