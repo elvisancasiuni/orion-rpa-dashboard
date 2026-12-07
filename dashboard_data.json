@@ -10259,6 +10259,15 @@
       "asunto": "+51 980 481 954",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "HIPERMERCADOS TOTTUS"
+    },
+    {
+      "id": "2026-12-07T16:57:52-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-07T16:57:52-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465679 - LEONCIO PRADO CHILCA",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
     }
   ]
 }
