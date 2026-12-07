@@ -10169,6 +10169,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | PRISONTEC S.A.C. - S383861 - CALLE LAS CORVINAS (CHANCHAMAYO - CHANCHAMAYO - JUNíN)",
       "detalle": "Correo enviado",
       "referencia": "PRISONTEC"
+    },
+    {
+      "id": "2026-12-07T14:12:09-05:00-correo_individual-GTD PERU S.A",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-07T14:12:09-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERU S.A - DBA - S451059-S451060",
+      "detalle": "Correo enviado",
+      "referencia": "GTD PERU S.A"
     }
   ]
 }
