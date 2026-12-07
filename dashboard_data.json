@@ -9890,6 +9890,15 @@
       "asunto": "+51 989 854 373",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-06T21:04:06-05:00-correo_individual-BOTICAS IP",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-06T21:04:06-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | BOTICAS IP S.A.C - S420778 - AVENIDA SANCHEZ CARRION NRO. 1099 (EL PORVENIR - TRUJILLO - LA LIBERTAD)",
+      "detalle": "Correo enviado",
+      "referencia": "BOTICAS IP"
     }
   ]
 }
