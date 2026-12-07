@@ -10088,6 +10088,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414132 - MASS MARSANO 35",
       "detalle": "Correo enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-07T10:03:57-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-07T10:03:57-05:00",
+      "cantidad": 1,
+      "asunto": "ORANGE - DBI - S403042 - MABE_CID176600\nSPSA - DBA - S414132 - MASS MARSANO 35\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
