@@ -10070,6 +10070,15 @@
       "asunto": "+51 988 074 192",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-07T09:56:48-05:00-correo_masiva-ORANGE",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-07T09:56:48-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | ORANGE - DBI - S403042 - MABE_CID176600",
+      "detalle": "Correo enviado",
+      "referencia": "ORANGE"
     }
   ]
 }
