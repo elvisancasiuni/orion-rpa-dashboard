@@ -10187,6 +10187,15 @@
       "asunto": "+51 943 892 796",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "GTD PERU S.A"
+    },
+    {
+      "id": "2026-12-07T15:54:43-05:00-correo_individual-GTD PERU S.A",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-07T15:54:43-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERU - S414926 - S414927",
+      "detalle": "Correo enviado",
+      "referencia": "GTD PERU S.A"
     }
   ]
 }
