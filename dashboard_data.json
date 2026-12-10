@@ -10205,6 +10205,15 @@
       "asunto": "S486953 - DBA - CONECTAMEF_HUANUCO_RESPALDO\nS486952 - DBA - CONECTAMEF_HUANUCO_PRINCIPAL\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T07:02:27-05:00-whatsapp-MINISTERIO DE ECONOMIA Y FINANZAS - MEF",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T07:02:27-05:00",
+      "cantidad": 1,
+      "asunto": "@sulises300",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
     }
   ]
 }
