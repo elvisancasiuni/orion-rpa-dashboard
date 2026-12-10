@@ -10358,6 +10358,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | UNNA TRANSPORTE-DBA-S392280",
       "detalle": "Correo enviado",
       "referencia": "UNNA TRANSPORTE S.A.C."
+    },
+    {
+      "id": "2026-12-10T10:11:38-05:00-whatsapp-UNNA TRANSPORTE S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T10:11:38-05:00",
+      "cantidad": 1,
+      "asunto": "+51 920 152 266",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "UNNA TRANSPORTE S.A.C."
     }
   ]
 }
