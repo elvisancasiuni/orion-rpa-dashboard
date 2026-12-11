@@ -11177,6 +11177,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | HPSA - DBA - S385624",
       "detalle": "Correo enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T11:01:25-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T11:01:25-05:00",
+      "cantidad": 1,
+      "asunto": "ORANGE - DBI - S391123 - CID168660\nORANGE - DBI - S391122 - CID168659\nHPSA - DBA - S385624\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
