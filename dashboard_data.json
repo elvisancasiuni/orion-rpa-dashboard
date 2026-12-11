@@ -11519,6 +11519,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-11T18:03:57-05:00-correo_individual-ENTEL CHILE",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T18:03:57-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | S383076 - DBI - ENTEL PERU S.A - VP",
+      "detalle": "Correo enviado",
+      "referencia": "ENTEL CHILE"
     }
   ]
 }
