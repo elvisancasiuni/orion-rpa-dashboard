@@ -11384,6 +11384,15 @@
       "asunto": "@emerscroll",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-11T16:24:51-05:00-correo_individual-SPSA",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T16:24:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414155 - MASS_NICOLINI_2",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
