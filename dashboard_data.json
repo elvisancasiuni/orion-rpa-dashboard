@@ -10673,6 +10673,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)",
       "detalle": "Correo enviado",
       "referencia": "MINISTERIO DEL AMBIENTE"
+    },
+    {
+      "id": "2026-12-10T23:30:09-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T23:30:09-05:00",
+      "cantidad": 1,
+      "asunto": "SPSA - DBA - S414155 - MASS_NICOLINI_2\nMINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
