@@ -11168,6 +11168,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | ORANGE - DBI - S391122 - CID168659",
       "detalle": "Correo enviado",
       "referencia": "ORANGE"
+    },
+    {
+      "id": "2026-12-11T10:37:59-05:00-correo_masiva-SPSA",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T10:37:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | HPSA - DBA - S385624",
+      "detalle": "Correo enviado",
+      "referencia": "SPSA"
     }
   ]
 }
