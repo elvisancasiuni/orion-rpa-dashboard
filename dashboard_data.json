@@ -10421,6 +10421,33 @@
       "asunto": "+51 985 047 429",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:56:59-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:56:59-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:10-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:10-05:00",
+      "cantidad": 1,
+      "asunto": "+51 986 653 901",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:38-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:38-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
