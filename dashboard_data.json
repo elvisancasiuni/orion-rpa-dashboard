@@ -10844,6 +10844,15 @@
       "asunto": "@EsromAP",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "FRANQUICIAS ALIMENTARIAS S.A."
+    },
+    {
+      "id": "2026-12-11T02:17:45-05:00-correo_individual-FINANCIERA OH S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T02:17:45-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | FINANCIERA OH - DBA - S443804",
+      "detalle": "Correo enviado",
+      "referencia": "FINANCIERA OH S.A."
     }
   ]
 }
