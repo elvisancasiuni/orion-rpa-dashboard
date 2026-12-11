@@ -11096,6 +11096,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CUSCO [RESPALDO] - S411423",
       "detalle": "Correo enviado",
       "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-11T06:08:59-05:00-correo_individual-HIPERMERCADOS TOTTUS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T06:08:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | HIPERMERCADOS TOTTUS - S476908 - DBA - SEDE: 315 - PIURA - AVENIDA ANDRES AVELINO CÁCERES NRO. S/N URB. MIRAFLORES (CASTILLA - PIURA - PIURA)",
+      "detalle": "Correo enviado",
+      "referencia": "HIPERMERCADOS TOTTUS"
     }
   ]
 }
