@@ -10520,6 +10520,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-10T21:58:51-05:00-correo_individual-LA TINKA S.A.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-10T21:58:51-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | LA TINKA - DBI - S391728 - SAN JUAN DE LURIGANCHO",
+      "detalle": "Correo enviado",
+      "referencia": "LA TINKA S.A."
     }
   ]
 }
