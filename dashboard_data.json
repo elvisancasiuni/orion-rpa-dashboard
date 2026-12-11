@@ -11087,6 +11087,15 @@
       "asunto": "SENCICO - CUSCO [RESPALDO] - S411423\nSW SENCICO - CUSCO [PRINCIPAL] - S411422\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T05:53:59-05:00-correo_individual-SENCICO",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:53:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - CUSCO [RESPALDO] - S411423",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
     }
   ]
 }
