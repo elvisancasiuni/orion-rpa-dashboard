@@ -11267,6 +11267,24 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S486950 - DBA - CONECTAMEF_CUSCO_PRINCIPAL",
       "detalle": "Correo enviado",
       "referencia": "MINISTERIO DE ECONOMIA Y FINANZAS - MEF"
+    },
+    {
+      "id": "2026-12-11T13:34:20-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-11T13:34:20-05:00",
+      "cantidad": 1,
+      "asunto": "SPSA - DBA - S414042 - MASS_ESTRELLA_DE_PRO\nS486950 - DBA - CONECTAMEF_CUSCO_PRINCIPAL\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T13:34:37-05:00-whatsapp-SPSA",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T13:34:37-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SPSA"
     }
   ]
 }
