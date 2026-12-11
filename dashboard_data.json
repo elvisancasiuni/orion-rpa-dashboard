@@ -10565,6 +10565,24 @@
       "asunto": "COMPARTAMOS - DBI - S487470 - 78_Tambo grande\nCOMPARTAMOS - DBA - S487471 - 78_Tambo grande\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-10T22:40:00-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:13-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:13-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
