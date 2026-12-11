@@ -11051,6 +11051,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | GLOBAL CROSSING - DBA - S470167-S470168",
       "detalle": "Correo enviado",
       "referencia": "GLOBAL CROSSING"
+    },
+    {
+      "id": "2026-12-11T05:48:18-05:00-correo_individual-SENCICO",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:48:18-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - CUSCO [PRINCIPAL] - S411422",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
     }
   ]
 }
