@@ -10556,6 +10556,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S487471 - 78_Tambo grande",
       "detalle": "Correo enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:39:37-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-10T22:39:37-05:00",
+      "cantidad": 1,
+      "asunto": "COMPARTAMOS - DBI - S487470 - 78_Tambo grande\nCOMPARTAMOS - DBA - S487471 - 78_Tambo grande\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
