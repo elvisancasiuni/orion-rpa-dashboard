@@ -11042,6 +11042,15 @@
       "asunto": "+51 988 074 192",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SENATI"
+    },
+    {
+      "id": "2026-12-11T05:45:10-05:00-correo_individual-GLOBAL CROSSING",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T05:45:10-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GLOBAL CROSSING - DBA - S470167-S470168",
+      "detalle": "Correo enviado",
+      "referencia": "GLOBAL CROSSING"
     }
   ]
 }
