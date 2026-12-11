@@ -10961,6 +10961,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-11T04:00:35-05:00-correo_individual-IG Networks",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T04:00:35-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | IG NETWORKS-DBA-S405667-S405668",
+      "detalle": "Correo enviado",
+      "referencia": "IG Networks"
     }
   ]
 }
