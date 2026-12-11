@@ -10538,6 +10538,15 @@
       "asunto": "+51 926 914 797",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-10T22:38:10-05:00-correo_masiva-COMPARTAMOS",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T22:38:10-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBI - S487470 - 78_Tambo grande",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
