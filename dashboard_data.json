@@ -10826,6 +10826,15 @@
       "asunto": "FRANQUICIAS ALIMENTARIAS S.A. S490143 20Mbps\nCOMPAÑIA MINERA ZAFRANAL S.A.C. - DBI - S409712\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T01:34:42-05:00-whatsapp-FRANQUICIAS ALIMENTARIAS S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T01:34:42-05:00",
+      "cantidad": 1,
+      "asunto": "@jbances27",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FRANQUICIAS ALIMENTARIAS S.A."
     }
   ]
 }
