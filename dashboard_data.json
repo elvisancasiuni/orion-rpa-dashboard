@@ -11456,6 +11456,24 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SCCP - DBA - S429972 - PICHINCHA",
       "detalle": "Correo enviado",
       "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:09-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:09-05:00",
+      "cantidad": 1,
+      "asunto": "@carlos.pcap",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:23-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:23-05:00",
+      "cantidad": 1,
+      "asunto": "@michaelmhc",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
     }
   ]
 }
