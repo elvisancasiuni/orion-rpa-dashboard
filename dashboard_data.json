@@ -10853,6 +10853,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | FINANCIERA OH - DBA - S443804",
       "detalle": "Correo enviado",
       "referencia": "FINANCIERA OH S.A."
+    },
+    {
+      "id": "2026-12-11T02:27:29-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-11T02:27:29-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S418936",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
