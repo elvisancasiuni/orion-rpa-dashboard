@@ -10979,6 +10979,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES - DBI 406714 - CALLE E. PALACIOS NRO. 170 URB. LAS MERCEDES (PIURA - PIURA - PIURA)",
       "detalle": "Correo enviado",
       "referencia": "COOPERATIVA DE AHORRO Y CREDITO DE SUB OFICIALES"
+    },
+    {
+      "id": "2026-12-11T05:39:47-05:00-correo_masiva-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-11T05:39:47-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465641 - ECER CUSCO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
     }
   ]
 }
