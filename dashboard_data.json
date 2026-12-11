@@ -10583,6 +10583,24 @@
       "asunto": "@eshuanm",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:26-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:26-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T22:40:39-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T22:40:39-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
