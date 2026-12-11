@@ -11474,6 +11474,15 @@
       "asunto": "@michaelmhc",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
+    },
+    {
+      "id": "2026-12-11T17:37:37-05:00-whatsapp-SERVICIOS DE CALL CENTER DEL PERU S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T17:37:37-05:00",
+      "cantidad": 1,
+      "asunto": "+51 977 343 646",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "SERVICIOS DE CALL CENTER DEL PERU S.A."
     }
   ]
 }
