@@ -11006,6 +11006,15 @@
       "asunto": "MTC - DBA - S465641 - ECER CUSCO\nSENATI - DBI - S448805 - AVENIDA PEDRO VILCAPASA NRO. 305 (WANCHAQ - CUSCO - CUSCO)\nSERVIC NAC DE ADIESTRAM EN TRABAJ INDUST - DBA - S412082 - CUSCO\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-11T05:41:19-05:00-whatsapp-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-11T05:41:19-05:00",
+      "cantidad": 1,
+      "asunto": "@cibertics.pe",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
     }
   ]
 }
