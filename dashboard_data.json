@@ -10448,6 +10448,33 @@
       "asunto": "+51 922 897 744",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:57:49-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:57:49-05:00",
+      "cantidad": 1,
+      "asunto": "@eshuanm",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:58:00-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:58:00-05:00",
+      "cantidad": 1,
+      "asunto": "+51 985 047 429",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-10T20:58:11-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-10T20:58:11-05:00",
+      "cantidad": 1,
+      "asunto": "+51 944 656 115",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
