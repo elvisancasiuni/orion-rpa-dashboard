@@ -10664,6 +10664,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SPSA - DBA - S414155 - MASS_NICOLINI_2",
       "detalle": "Correo enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-10T23:29:44-05:00-correo_masiva-MINISTERIO DEL AMBIENTE",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-10T23:29:44-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MINISTERIO DEL AMBIENTE - TELEFONIA DIGITAL - S387452 - (LIMA-LIMA-SAN ISIDRO)",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DEL AMBIENTE"
     }
   ]
 }
