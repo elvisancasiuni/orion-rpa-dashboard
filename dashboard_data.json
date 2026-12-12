@@ -11825,6 +11825,15 @@
       "asunto": "COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S467457\nCOMPAÑIA HARD DISCOUNT S.A.C. - DBA - S433633\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T03:09:42-05:00-whatsapp-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T03:09:42-05:00",
+      "cantidad": 1,
+      "asunto": "Jhonny Llanos",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
