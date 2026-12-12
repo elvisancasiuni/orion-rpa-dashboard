@@ -11816,6 +11816,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S433633",
       "detalle": "Correo enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T03:09:18-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T03:09:18-05:00",
+      "cantidad": 1,
+      "asunto": "COMPAÑIA HARD DISCOUNT S.A.C. - DBA - S467457\nCOMPAÑIA HARD DISCOUNT S.A.C. - DBA - S433633\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
