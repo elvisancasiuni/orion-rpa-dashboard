@@ -11609,6 +11609,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S417448 DORELL CAB PRINCIPAL",
       "detalle": "Correo enviado",
       "referencia": "DOREL LATAM S.A. SUCURSAL DEL PERU"
+    },
+    {
+      "id": "2026-12-12T02:07:18-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T02:07:18-05:00",
+      "cantidad": 1,
+      "asunto": "IG NETWORKS - DBA - S440598-S440599 - DATACOM\nS417448 DORELL CAB PRINCIPAL\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
     }
   ]
 }
