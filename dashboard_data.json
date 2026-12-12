@@ -11591,6 +11591,15 @@
       "asunto": "+51 954 634 684",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:05:58-05:00-correo_masiva-IG Networks",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T02:05:58-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | IG NETWORKS - DBA - S440598-S440599 - DATACOM",
+      "detalle": "Correo enviado",
+      "referencia": "IG Networks"
     }
   ]
 }
