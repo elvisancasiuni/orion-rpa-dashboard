@@ -11753,6 +11753,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBI - S368807 - 44_Chimbote",
       "detalle": "Correo enviado",
       "referencia": "COMPARTAMOS"
+    },
+    {
+      "id": "2026-12-12T02:34:09-05:00-whatsapp-COMPARTAMOS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T02:34:09-05:00",
+      "cantidad": 1,
+      "asunto": "+51 922 897 744",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
