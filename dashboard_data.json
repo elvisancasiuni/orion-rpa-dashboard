@@ -11555,6 +11555,15 @@
       "asunto": "FALABELLA - DBA - S443236 - MA _PIURA (336679)\nFALABELLA - DBA - S443219 - HT_PIURA NORTE_UEN1 (336482)\n",
       "detalle": "Evento masivo enviado por WhatsApp",
       "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T01:29:54-05:00-whatsapp-FALABELLA TECNOLOGIA PERU S.A.C.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T01:29:54-05:00",
+      "cantidad": 1,
+      "asunto": "@rotch98",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "FALABELLA TECNOLOGIA PERU S.A.C."
     }
   ]
 }
