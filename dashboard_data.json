@@ -11690,6 +11690,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T02:29:53-05:00-correo_individual-COMPARTAMOS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T02:29:53-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPARTAMOS - DBA - S368808 - 44_Chimbote",
+      "detalle": "Correo enviado",
+      "referencia": "COMPARTAMOS"
     }
   ]
 }
