@@ -11978,6 +11978,15 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | SENCICO - AREQUIPA - GRAU [RESPALDO] - S411429",
       "detalle": "Correo enviado",
       "referencia": "SENCICO"
+    },
+    {
+      "id": "2026-12-12T21:05:21-05:00-correo_masiva-SENCICO",
+      "tipo": "correo_masiva",
+      "fecha_hora": "2026-12-12T21:05:21-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | SW SENCICO - AREQUIPA - GRAU [PRINCIPAL] - S411428",
+      "detalle": "Correo enviado",
+      "referencia": "SENCICO"
     }
   ]
 }
