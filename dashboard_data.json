@@ -12275,6 +12275,15 @@
       "asunto": "+51 975 463 188",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
+    },
+    {
+      "id": "2026-12-13T14:07:27-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T14:07:27-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465679 - LEONCIO PRADO CHILCA",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
     }
   ]
 }
