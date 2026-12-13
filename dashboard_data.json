@@ -12248,6 +12248,15 @@
       "asunto": "+51 960 181 633",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T13:24:49-05:00-correo_individual-MINISTERIO DE TRANSPORTES Y COMUNICACION",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T13:24:49-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | MTC - DBA - S465658 - ECER CHICLAYO",
+      "detalle": "Correo enviado",
+      "referencia": "MINISTERIO DE TRANSPORTES Y COMUNICACION"
     }
   ]
 }
