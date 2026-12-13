@@ -12095,6 +12095,15 @@
       "asunto": "+51 926 914 797",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "LA TINKA S.A."
+    },
+    {
+      "id": "2026-12-12T22:47:07-05:00-correo_individual-GTD PERÚ S.A",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-12T22:47:07-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | GTD PERÚ S.A-20421780472-DBA-S468712-S468713",
+      "detalle": "Correo enviado",
+      "referencia": "GTD PERÚ S.A"
     }
   ]
 }
