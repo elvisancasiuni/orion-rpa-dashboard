@@ -12032,6 +12032,24 @@
       "asunto": "MONITOREO | STATUS: SERVICE DOWN | S449548 - S488850- DBA COMPANIA HARD DISCOUNT",
       "detalle": "Correo enviado",
       "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
+    },
+    {
+      "id": "2026-12-12T21:47:25-05:00-masiva-masivo",
+      "tipo": "masiva",
+      "fecha_hora": "2026-12-12T21:47:25-05:00",
+      "cantidad": 1,
+      "asunto": "Huancayo - S420759 - TIENDAS DEL MEJORAMIENTO DEL HOGAR\nS449548 - S488850- DBA COMPANIA HARD DISCOUNT\n",
+      "detalle": "Evento masivo enviado por WhatsApp",
+      "referencia": "masivo"
+    },
+    {
+      "id": "2026-12-12T21:47:57-05:00-whatsapp-TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A.",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-12T21:47:57-05:00",
+      "cantidad": 1,
+      "asunto": "@a.leguia",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "TIENDAS DEL MEJORAMIENTO DEL HOGAR S.A."
     }
   ]
 }
