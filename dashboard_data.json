@@ -12239,6 +12239,15 @@
       "asunto": "+51 936 113 959",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "OPTICAL NETWORKS"
+    },
+    {
+      "id": "2026-12-13T11:04:22-05:00-whatsapp-OPTICAL NETWORKS",
+      "tipo": "whatsapp",
+      "fecha_hora": "2026-12-13T11:04:22-05:00",
+      "cantidad": 1,
+      "asunto": "+51 960 181 633",
+      "detalle": "Mensaje WhatsApp enviado",
+      "referencia": "OPTICAL NETWORKS"
     }
   ]
 }
