@@ -12203,6 +12203,15 @@
       "asunto": "+51 919 545 412",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "SPSA"
+    },
+    {
+      "id": "2026-12-13T11:03:08-05:00-correo_individual-OPTICAL NETWORKS",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-13T11:03:08-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | OPTICAL NETWORKS - DBA - S429225-S429226",
+      "detalle": "Correo enviado",
+      "referencia": "OPTICAL NETWORKS"
     }
   ]
 }
