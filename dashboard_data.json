@@ -12671,6 +12671,15 @@
       "asunto": "@emerscroll",
       "detalle": "Mensaje WhatsApp enviado",
       "referencia": "UNIVERSIDAD CESAR VALLEJO UCV"
+    },
+    {
+      "id": "2026-12-14T13:51:59-05:00-correo_individual-COMPAÑIA HARD DISCOUNT S.A.C.",
+      "tipo": "correo_individual",
+      "fecha_hora": "2026-12-14T13:51:59-05:00",
+      "cantidad": 1,
+      "asunto": "MONITOREO | STATUS: SERVICE DOWN | COMPANIA HARD DISCOUNT S.A.C. - DBA - S487657",
+      "detalle": "Correo enviado",
+      "referencia": "COMPAÑIA HARD DISCOUNT S.A.C."
     }
   ]
 }
